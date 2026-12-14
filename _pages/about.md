@@ -28,9 +28,9 @@ I recently graduated _magna cum laude_ from Princeton, majoring in computer scie
 
 My research focuses on alignment + safety, technical governance, and AI law and policy.
 
-**1. Alignment + Safety:** I'm particularly interested in investigating **MARL for safety and safety for MARL**: how can we use multi-agent RL to improve the adversarial robustness of language models? Conversely, how can we tackle new safety risks that emerge in multi-agent LLM systems? And, can benign coordination and cooperation training necessarily be decoupled from catastrophic collusion (e.g. agent swarms conducting cyberattacks)?
+**1. Alignment + Safety:** I'm particularly interested in investigating **MARL for safety and safety for MARL**: how can we use multi-agent RL to improve the adversarial robustness of language models? Conversely, how can we tackle new safety risks that emerge in multi-agent LLM systems? And, can benign coordination and cooperation training be decoupled from catastrophic collusion (e.g. agent swarms conducting cyberattacks)?
 
-**2. Technical Governance:** What should **robust and generalizable evals** look like for highly-personalized persistent agents like Muse and Instinct? What is going on with **data centers**, and how can hyperscalers build community relationships with binding commitments? How exactly do we **pace the frontier** responsibly, cohesively, and continuously?
+**2. Technical Governance:** What should **robust and generalizable evals** look like for highly-personalized persistent agents like Muse and Instinct? How exactly do we **pace the frontier** responsibly, cohesively, and continuously?
 
 **3. AI Law and Policy:** How should **tort law** adapt in a world with ASI? Does ASI provide a stronger case for evaluating AI agents through the lens of strict liability rather than negligence?
 
@@ -43,7 +43,7 @@ Outside of research, I led [AI@Princeton](https://www.aiatprinceton.com/officers
 ### research highlights:
 
 <ul>
-  <li><b>Multi-Agent Systems.</b> <a href="https://openreview.net/forum?id=WyKCfdXB61">Scaling Laws for Strategic Interactions</a> (ICML Agents in the Wild Workshop, 2026)</li>
+  <li><b>Multi-Agent Systems.</b> <a href="https://openreview.net/forum?id=WyKCfdXB61">Scaling Laws for Strategic Interactions</a> (ICML Agents in the Wild Workshop and New Frontiers in Game-Theoretic Learning Workshop, 2026)</li>
 
   <li><b>Agent Safety Evals.</b> <a href="https://arxiv.org/abs/2505.18384">Dynamic Risk Assessments for Offensive Cybersecurity Agents</a> (NeurIPS, 2025)</li>
 

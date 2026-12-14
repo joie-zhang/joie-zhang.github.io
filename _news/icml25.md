@@ -1,6 +1,6 @@
 ---
 layout: post
-date: 2025-07-19
+date: 2025-07
 inline: true
 related_posts: false
 ---
